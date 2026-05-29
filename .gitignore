@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Environments
+.env
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data
+*.csv
+*.xlsx
+*.parquet
+*.zip
+*.gz
+data/raw/
+data/processed/
+!data/loaders.py
+!data/__init__.py
+
+# Checkpoints
+checkpoints/
+lightning_logs/
+
+# Logs
+logs/
+wandb/
+runs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models
+*.pt
+*.pth
+*.onnx
